@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Study Group Finder</title>
+  <link rel="stylesheet" href="shri.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Study Group Finder</h1>
+
+    <form id="groupForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="text" id="subject" placeholder="Subject (e.g. Calculus)" required />
+      <input type="text" id="time" placeholder="Preferred Time (e.g. 5 PM)" required />
+      <input type="text" id="platform" placeholder="Platform (e.g. Zoom, Discord)" required />
+      <button type="submit">Create Group</button>
+    </form>
+
+    <h2>Available Study Groups</h2>
+    <ul id="groupList"></ul>
+  </div>
+
+  <script src="shri.js"></script>
+</body>
+</html>

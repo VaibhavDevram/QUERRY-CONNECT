@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"path": "../c"
+		},
+		{
+			"path": "../c++"
+		},
+		{
+			"path": "../HTML"
+		},
+		{
+			"path": "../java"
+		},
+		{
+			"path": "../project-bolt-sb1-sntzazms"
+		},
+		{
+			"path": "../python"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"code-runner.saveAllFilesBeforeRun": false,
+		"code-runner.runInTerminal": true
+	}
+}

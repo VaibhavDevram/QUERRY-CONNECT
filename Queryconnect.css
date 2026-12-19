@@ -1,0 +1,131 @@
+body {
+    font-family:'Gill sans','Gill Sans MT','Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    background-color:#000000;
+    color:#fff;
+    overflow:hidden;
+
+}
+.main {
+    display: flex;
+    height:100vh;
+    padding:0.5rem;
+
+}
+
+.sidebar {
+    background-color:#000;
+    width:340px;
+    border-radius:1rem;
+    margin-right:0.7rem;
+    
+    
+
+}
+
+.chat-container {
+    background-color:#121212;
+    flex:1;
+    border-radius:1rem;
+    overflow:auto;
+    padding:20px;
+    display: flex;
+    
+    gap: 300px;
+    
+}
+
+
+    
+
+
+#userImage {
+    width:15%;
+    color:#fff;
+}    
+
+#aiImage {
+    width:15%;
+    color:#fff;
+    
+    
+}    
+
+a {
+    text-decoration:none;
+    color:#fff;
+    position:relative
+    
+}
+
+.nev {
+    background-color:#121212;
+    border-radius:1rem;
+    display:flex;
+    flex-direction:column;
+    height:100vh;
+    padding:0.5 0.75rem;
+    
+}
+
+.nev-option {
+    line-height:2.5rem;
+    opacity:0.7;
+    padding:2.9rem 5rem
+    
+    
+}
+
+.nev-option img {
+    font-size:1.25;
+    margin-top:3rem
+    
+}
+
+.nev-option a {
+    font-size: 1.2rem;
+    margin-left:1rem;
+    font-size: 25px;
+
+}
+
+.card {
+    width: 400px;
+    height: 150px;
+    border: 2px solid white;
+    display: inline-block;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: white;
+    padding: 0px 10px 0px 10px;
+    
+}
+
+img {
+    width: 100%;
+    display: inline-block;
+}
+.desc {
+    border-radius: 5px;
+    /* padding: 0px 10px 0px 10px; */
+
+    
+    
+}
+
+.nev {
+    align-items: center;
+    font-size: 30px;
+   
+}
+
+.desc a:hover{
+    background-color: rgba(0, 0, 255, 0.37);
+    
+    font-size:25px;
+
+    
+}
+
+    
+    
